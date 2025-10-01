@@ -51,7 +51,7 @@ module "vm" {
   resource_group_name = var.resource_group_name
   location            = var.location
   vm_name             = "studycraft-server"
-  vm_size             = "Standard_B1ms"
+  vm_size             = "Standard_B2s"
   subnet_id           = module.vnet.subnet_id
   public_ip_name      = "studycraft-public-ip"
   nic_name            = "studycraft-nic"
