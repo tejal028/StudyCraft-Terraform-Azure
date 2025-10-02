@@ -35,3 +35,7 @@ variable "os_disk_size_gb" {
 variable "nsg_id" {
   type = string
 }
+
+variable "source_image_id" {
+  type = string
+}

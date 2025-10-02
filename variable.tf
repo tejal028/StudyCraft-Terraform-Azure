@@ -9,3 +9,7 @@ variable "location" {
 variable "admin_username" {
   type = string
 }
+
+variable "source_image_id" {
+  type = string
+}

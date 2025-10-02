@@ -60,4 +60,5 @@ module "vm" {
   public_ip_allocation = "Static"
   os_disk_size_gb = 30
   nsg_id              = module.nsg.nsg_id
+  source_image_id = var.source_image_id
 }

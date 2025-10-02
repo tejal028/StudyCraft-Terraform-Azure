@@ -40,12 +40,14 @@ resource "azurerm_linux_virtual_machine" "vm" {
     disk_size_gb         = var.os_disk_size_gb
   }
 
-  source_image_reference {
-  publisher = "Canonical"
-  offer     = "0001-com-ubuntu-server-jammy"  # use exact value from portal
-  sku       = "22_04-lts"
-  version   = "latest"
-  }
+  # source_image_reference {
+  # publisher = "Canonical"
+  # offer     = "0001-com-ubuntu-server-jammy"  # use exact value from portal
+  # sku       = "22_04-lts"
+  # version   = "latest"
+  # }
+
+  source_image_id = var.source_image_id
 }
 
 resource "azurerm_network_interface_security_group_association" "nic_nsg_assoc" {
